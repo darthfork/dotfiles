@@ -133,6 +133,7 @@ get_k8s_info() {
 
   local context=$(kubectl config current-context 2>/dev/null)
   [[ -n $context ]] || return  # Exit if no context
+  context=${context##*:cluster/}  # EKS ARN contexts: show just the cluster name
 
   local namespace=$(kubectl config view --minify --output 'jsonpath={..namespace}' 2>/dev/null)
   # Use default namespace if none specified
