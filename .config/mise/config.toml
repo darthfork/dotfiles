@@ -1,5 +1,9 @@
 [settings]
-trusted_config_paths = ["/Users/abhishekrai/workspace/dotfiles/.config/mise", "/Users/abhishekrai/workspace/darthfork/dotfiles/.config/mise", "/home/abhishek/workspace/dotfiles/.config/mise"]
+trusted_config_paths = [
+  "/Users/abhishekrai/workspace/dotfiles/.config/mise",
+  "/Users/abhishekrai/workspace/darthfork/dotfiles/.config/mise",
+  "/home/abhishek/workspace/dotfiles/.config/mise",
+]
 
 [tools]
 # Language runtimes
@@ -7,37 +11,39 @@ go     = "1.26.5"
 node   = "22.22.0"
 python = "3.12.13"
 ruby   = "3.3.5"
+lua    = "5.5.1"
 
 # Go - prebuilt binaries via aqua
 "aqua:golangci/golangci-lint" = "2.3.1"
 "aqua:securego/gosec"         = "2.22.7"
 
 # General CLI tools (prebuilt binaries via aqua)
-"aqua:BurntSushi/ripgrep"             = "latest"
-"aqua:ahmetb/kubectx"                 = "latest"
-"aqua:ahmetb/kubectx/kubens"          = "latest"
-"aqua:bazelbuild/bazel-watcher"       = "latest"
-"aqua:bazelbuild/bazelisk"            = "latest"
+"aqua:BurntSushi/ripgrep"               = "latest"
+"aqua:ahmetb/kubectx"                   = "latest"
+"aqua:ahmetb/kubectx/kubens"            = "latest"
+"aqua:bazelbuild/bazel-watcher"         = "latest"
+"aqua:bazelbuild/bazelisk"              = "latest"
 "aqua:bazelbuild/buildtools/buildifier" = "latest"
 "aqua:bazelbuild/buildtools/buildozer"  = "latest"
-"aqua:cli/cli"                        = "latest"
-"aqua:derailed/k9s"                   = "latest"
-"aqua:hadolint/hadolint"              = "latest"
-"aqua:hashicorp/terraform-ls"         = "latest"
-"aqua:helm/helm"                      = "latest"
-"aqua:jqlang/jq"                      = "latest"
-"aqua:junegunn/fzf"                   = "latest"
-"aqua:koalaman/shellcheck"            = "latest"
-"aqua:kubernetes-sigs/kind"           = "latest"
-"aqua:kubernetes/kubernetes/kubectl"  = "latest"
-"aqua:kubernetes/minikube"            = "latest"
-"aqua:mikefarah/yq"                   = "latest"
-"aqua:sharkdp/fd"                     = "latest"
-"aqua:terraform-linters/tflint"       = "latest"
-"aqua:tilt-dev/ctlptl"                = "latest"
-"aqua:tilt-dev/tilt"                  = "latest"
-"aqua:tree-sitter/tree-sitter"        = "latest"
-"aqua:wagoodman/dive"                 = "latest"
+"aqua:cli/cli"                          = "latest"
+"aqua:derailed/k9s"                     = "latest"
+"aqua:hadolint/hadolint"                = "latest"
+"aqua:hashicorp/terraform-ls"           = "latest"
+"aqua:helm/helm"                        = "latest"
+"aqua:jqlang/jq"                        = "latest"
+"aqua:junegunn/fzf"                     = "latest"
+"aqua:koalaman/shellcheck"              = "latest"
+"aqua:kubernetes-sigs/kind"             = "latest"
+"aqua:kubernetes/kubernetes/kubectl"    = "latest"
+"aqua:kubernetes/minikube"              = "latest"
+"aqua:mikefarah/yq"                     = "latest"
+"aqua:prometheus/prometheus"            = "3.11.3"
+"aqua:sharkdp/fd"                       = "latest"
+"aqua:terraform-linters/tflint"         = "latest"
+"aqua:tilt-dev/ctlptl"                  = "latest"
+"aqua:tilt-dev/tilt"                    = "latest"
+"aqua:tree-sitter/tree-sitter"          = "latest"
+"aqua:wagoodman/dive"                   = "latest"
 
 # Lua
 "aqua:LuaLS/lua-language-server" = "latest"
@@ -52,12 +58,14 @@ ruff                     = "latest"
 uv                       = "latest"
 "pipx:jc"                = "latest"
 "pipx:python-lsp-server" = "1.9"
+"pypi:grip"              = "latest"
+"pypi:yamllint"          = "latest"
 
 # Node / Bun
 bun          = "latest"
 "npm:eslint" = "latest"
+"npm:mailsy" = { version = "latest", allow_low_downloads = true }
 
 # Ruby
 "gem:github_changelog_generator" = "1.16.4"
 "gem:rubocop"                    = "latest"
-"aqua:prometheus/prometheus" = "3.11.3"
