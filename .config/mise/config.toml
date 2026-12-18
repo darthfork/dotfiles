@@ -7,15 +7,15 @@ trusted_config_paths = [
 
 [tools]
 # Language runtimes
-go     = "1.26.5"
-node   = "22.22.0"
-python = "3.12.13"
-ruby   = "3.3.5"
+go     = "1.27.5"
+node   = "26.15.0"
+python = "3.15.3"
+ruby   = "4.0.10"
 lua    = "5.5.1"
 
 # Go - prebuilt binaries via aqua
-"aqua:golangci/golangci-lint" = "2.3.1"
-"aqua:securego/gosec"         = "2.22.7"
+"aqua:golangci/golangci-lint" = "2.16.0"
+"aqua:securego/gosec"         = "2.30.0"
 
 # General CLI tools (prebuilt binaries via aqua)
 "aqua:BurntSushi/ripgrep"               = "latest"
@@ -38,7 +38,7 @@ lua    = "5.5.1"
 "aqua:kubernetes/kubernetes/kubectl"    = "latest"
 "aqua:kubernetes/minikube"              = "latest"
 "aqua:mikefarah/yq"                     = "latest"
-"aqua:prometheus/prometheus"            = "3.11.3"
+"aqua:prometheus/prometheus"            = "3.17.0"
 "aqua:sharkdp/fd"                       = "latest"
 "aqua:terraform-linters/tflint"         = "latest"
 "aqua:tilt-dev/ctlptl"                  = "latest"
@@ -58,7 +58,7 @@ lua    = "5.5.1"
 ruff                     = "latest"
 uv                       = "latest"
 "pipx:jc"                = "latest"
-"pipx:python-lsp-server" = "1.9"
+"pipx:python-lsp-server" = "1.15.0"
 "pypi:grip"              = "latest"
 "pypi:yamllint"          = "latest"
 
@@ -68,5 +68,5 @@ bun          = "latest"
 "npm:mailsy" = { version = "latest", allow_low_downloads = true }
 
 # Ruby
-"gem:github_changelog_generator" = "1.16.4"
+"gem:github_changelog_generator" = "1.23.0"
 "gem:rubocop"                    = "latest"
